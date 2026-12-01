@@ -8,5 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "MongooseIM container application prepared for TerraMaster TOS"
+  "description": "MongooseIM is a self-hosted XMPP messaging server with BOSH/HTTP binding and federation support for TerraMaster TOS"
 }

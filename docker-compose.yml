@@ -4,3 +4,15 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      JOIN_CLUSTER: "false"
+    ports:
+      - "10584:5280"
+      - "10585:5222"
+      - "10586:5269"
+    volumes:
+      - mongooseim_member:/member
+      - mongooseim_data:/var/lib/mongooseim
+
+volumes:
+  mongooseim_member:
+  mongooseim_data:

@@ -4,7 +4,7 @@ MongooseIM  是面向 TerraMaster TOS 的应用说明与部署文档。
 
 ## 应用简介
 
-MongooseIM 是一个可在自有 NAS 上运行的容器应用。
+MongooseIM 是一个可在自有 NAS 上运行的 XMPP 即时通讯服务器，提供 XMPP 客户端连接、BOSH/HTTP 绑定与服务器间联邦能力。
 
 - 上游项目：https://www.erlang-solutions.com/products/mongooseim.html
 - Docker 镜像：mongooseim/mongooseim:PR-4378
